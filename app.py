@@ -277,4 +277,4 @@ figure = draw_network(
     ),
     failed_edge=st.session_state.failed_edge,
 )
-st.plotly_chart(figure, use_container_width=True)
+st.plotly_chart(figure, width="stretch")
