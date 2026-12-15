@@ -1,0 +1,20 @@
+{
+  "directed": false,
+  "nodes": [
+    {"id": "A", "label": "Router A"},
+    {"id": "B", "label": "Router B"},
+    {"id": "C", "label": "Router C"},
+    {"id": "D", "label": "Router D"},
+    {"id": "E", "label": "Router E"},
+    {"id": "F", "label": "Router F"}
+  ],
+  "edges": [
+    {"source": "A", "target": "B", "weight": 4, "enabled": true},
+    {"source": "A", "target": "C", "weight": 2, "enabled": true},
+    {"source": "C", "target": "B", "weight": 1, "enabled": true},
+    {"source": "B", "target": "D", "weight": 5, "enabled": true},
+    {"source": "C", "target": "D", "weight": 8, "enabled": true},
+    {"source": "D", "target": "E", "weight": 2, "enabled": true},
+    {"source": "E", "target": "F", "weight": 3, "enabled": true}
+  ]
+}
